@@ -1,0 +1,286 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+/* FORM */
+
+.form-section {
+    width: 90%;
+    margin: auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    box-sizing: border-box;
+}
+
+.form-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 200px;
+    /* prevent too small inputs on mobile */
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #66afe9;
+    box-shadow: 0 0 5px rgba(102, 175, 233, 0.6);
+}
+
+.file-input {
+    margin-top: 5px;
+}
+
+button {
+    width: 10%;
+    padding: 12px;
+    border: none;
+    background: #007bff;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+
+/* TABLE */
+
+.table-section {
+    width: 90%;
+    margin: 20px auto;
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    box-sizing: border-box;
+}
+
+.table-wrapper {
+    max-height: 400px;
+    overflow-y: auto;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+}
+
+th {
+    background: #007bff;
+    color: #fff;
+    padding: 12px;
+    position: sticky;
+    top: 0;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+
+
+/* FORM SUBMIT BUTTON */
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.submit-btn,
+.cancel-btn {
+    min-width: 100px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #fff;
+}
+
+.submit-btn {
+    background: #007bff;
+}
+
+.cancel-btn {
+    background: #6c757d;
+}
+
+.submit-btn:hover,
+.cancel-btn:hover {
+    opacity: 0.85;
+}
+
+
+/* TABLE ACTION BUTTONS */
+
+.table-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+
+/* EDIT BUTTON */
+
+.edit-btn {
+    background-color: #28a745;
+    padding: 12px 20px;
+    /* smaller padding */
+    font-size: 12px;
+    border: none;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* center text */
+}
+
+
+/* HOVER */
+
+.edit-btn:hover {
+    opacity: 0.85;
+}
+
+
+/* DELETE BUTTON */
+
+.delete-btn {
+    background-color: #dd1b2f;
+    color: #fff;
+    padding: 12px 20px;
+    /* smaller padding */
+    font-size: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* center text */
+}
+
+
+/* HOVER */
+
+.delete-btn:hover {
+    opacity: 0.85;
+}
+
+@media (max-width: 768px) {
+    .form-section,
+    .table-section {
+        width: 100%;
+        padding: 15px;
+    }
+    .form-row {
+        flex-direction: column;
+    }
+    table,
+    th,
+    td {
+        font-size: 12px;
+        padding: 6px;
+    }
+    img {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-section h2 {
+        font-size: 18px;
+    }
+    table,
+    th,
+    td {
+        font-size: 10px;
+    }
+}
+
+:host {
+    display: block;
+    transform: none !important;
+}
+
+:host * {
+    transform: none !important;
+    transition: none !important;
+}
+
+
+/* FORCE STOP ANY BODY LEVEL EFFECT */
+
+:host-context(body) {
+    transform: none !important;
+    perspective: none !important;
+}
+
+:host-context(html),
+:host-context(body) {
+    transform: none !important;
+    perspective: none !important;
+}
+
+html,
+body {
+    transform: none !important;
+    perspective: none !important;
+}
